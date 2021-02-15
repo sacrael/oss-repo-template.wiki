@@ -1,0 +1,2 @@
+### Lab 3 - Documentation
+An area of interest that I may want to explore in my project is neural networks and machine learning. There is a plethora of information regarding these topics, and existing tool such as tensorflow that can ease the process of developing ML models. In my project, I can include the ability to visually develop models on the fly. At the end, users can use the software to seamlessly develop ML models.
